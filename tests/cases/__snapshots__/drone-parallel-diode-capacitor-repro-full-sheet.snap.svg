@@ -1,4 +1,4 @@
-<svg width="1800" height="2182" viewBox="0 0 1800 2182" xmlns="http://www.w3.org/2000/svg">
+<svg width="1800" height="2138" viewBox="0 0 1800 2138" xmlns="http://www.w3.org/2000/svg">
   <g transform="translate(0, 0)">
     <svg xmlns="http://www.w3.org/2000/svg" class="tscircuit-schematic" width="1800" height="1200" style="background-color: rgb(245, 241, 237)" data-real-to-screen-transform="matrix(19.4678780013,0,0,-19.4678780013,587.0538611291,405.515898767)" data-software-used-string="@tscircuit/core@0.0.2132"><style>
               .boundary { fill: rgb(245, 241, 237); }
@@ -63,9 +63,9 @@
 <g data-issue-number="6" data-issue-type="DecouplingCapacitorsNotCloseTogether" transform="translate(1318.072680077915 621.29007138221) scale(1)"><title>#6 DecouplingCapacitorsNotCloseTogether
 &lt;DecouplingCapacitorsNotCloseTogether rail=&quot;V3V3&quot; ground=&quot;GND&quot; capacitorNames=&quot;COUT1, COUT2, CESP, CESPHF, CIMU, CIMUB, CIO&quot; maxBodyGap=&quot;31.1&quot; maxRecommendedBodyGap=&quot;1&quot; message=&quot;Group the decoupling capacitors between V3V3 and GND closer together in this schematic block. Preserve their net connections.&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">6</text></g>
 <g data-issue-number="7" data-issue-type="RailPathTooSpreadOut" transform="translate(567.5859831278 31.413367942819946) scale(1)"><title>#7 RailPathTooSpreadOut
-&lt;RailPathTooSpreadOut hostName=&quot;U1&quot; pinName=&quot;3V3&quot; railType=&quot;power&quot; pathSpan=&quot;12.14&quot; pathLength=&quot;15.502&quot; message=&quot;Visible path from U1.3V3 to power spans 12.14 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces.&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">7</text></g>
+&lt;RailPathTooSpreadOut hostName=&quot;U1&quot; pinName=&quot;3V3&quot; railType=&quot;power&quot; pathSpan=&quot;12.14&quot; pathLength=&quot;15.502&quot; message=&quot;Visible path from U1.3V3 to power spans 12.14 schematic units; shorten the visible wire or connect U1.3V3 to a nearby power symbol.&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">7</text></g>
 <g data-issue-number="8" data-issue-type="RailPathTooSpreadOut" transform="translate(1189.584685269335 504.48280337440997) scale(1)"><title>#8 RailPathTooSpreadOut
-&lt;RailPathTooSpreadOut hostName=&quot;U2&quot; pinName=&quot;FSYNC&quot; railType=&quot;ground&quot; pathSpan=&quot;9.88&quot; pathLength=&quot;11.33&quot; message=&quot;Visible path from U2.FSYNC to ground spans 9.88 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces.&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">8</text></g>
+&lt;RailPathTooSpreadOut hostName=&quot;U2&quot; pinName=&quot;FSYNC&quot; railType=&quot;ground&quot; pathSpan=&quot;9.88&quot; pathLength=&quot;11.33&quot; message=&quot;Visible path from U2.FSYNC to ground spans 9.88 schematic units; shorten the visible wire or connect U2.FSYNC to a nearby ground symbol.&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">8</text></g>
 <g data-issue-number="9" data-issue-type="InductorSeparatedFromChipPins" transform="translate(1198.34523036992 89.81700194671998) scale(1)"><title>#9 InductorSeparatedFromChipPins
 &lt;InductorSeparatedFromChipPins hostComponentName=&quot;U3&quot; inductorName=&quot;L1&quot; maxPinDistance=&quot;7.534&quot; maxRecommendedPinDistance=&quot;3&quot; message=&quot;Place L1 beside its two connected pins on the left side of U3 so the connections can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required.&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">9</text></g>
 <g data-issue-number="9" data-issue-type="InductorSeparatedFromChipPins" transform="translate(1316.5588627515035 97.02062987510283) scale(1)"><title>#9 InductorSeparatedFromChipPins
@@ -107,12 +107,10 @@
 <tspan x="52" dy="22">  their net connections.&quot; /&gt;</tspan>
 <tspan x="52" dy="22">&lt;RailPathTooSpreadOut hostName=&quot;U1&quot; pinName=&quot;3V3&quot; railType=&quot;power&quot; pathSpan=&quot;12.14&quot;</tspan>
 <tspan x="52" dy="22">  pathLength=&quot;15.502&quot; message=&quot;Visible path from U1.3V3 to power spans 12.14 schematic units;</tspan>
-<tspan x="52" dy="22">  move the connected support elements closer together near the pin and recompute their schematic</tspan>
-<tspan x="52" dy="22">  traces.&quot; /&gt;</tspan>
+<tspan x="52" dy="22">  shorten the visible wire or connect U1.3V3 to a nearby power symbol.&quot; /&gt;</tspan>
 <tspan x="52" dy="22">&lt;RailPathTooSpreadOut hostName=&quot;U2&quot; pinName=&quot;FSYNC&quot; railType=&quot;ground&quot; pathSpan=&quot;9.88&quot;</tspan>
 <tspan x="52" dy="22">  pathLength=&quot;11.33&quot; message=&quot;Visible path from U2.FSYNC to ground spans 9.88 schematic units;</tspan>
-<tspan x="52" dy="22">  move the connected support elements closer together near the pin and recompute their schematic</tspan>
-<tspan x="52" dy="22">  traces.&quot; /&gt;</tspan>
+<tspan x="52" dy="22">  shorten the visible wire or connect U2.FSYNC to a nearby ground symbol.&quot; /&gt;</tspan>
 <tspan x="52" dy="22">&lt;InductorSeparatedFromChipPins hostComponentName=&quot;U3&quot; inductorName=&quot;L1&quot; maxPinDistance=&quot;7.534&quot;</tspan>
 <tspan x="52" dy="22">  maxRecommendedPinDistance=&quot;3&quot; message=&quot;Place L1 beside its two connected pins on the left side</tspan>
 <tspan x="52" dy="22">  of U3 so the connections can be read together. Preserve pin connections, leave room for</tspan>
@@ -125,7 +123,7 @@
 <g data-listing-issue-number="5"><circle cx="24" cy="541" r="11" fill="#b91c1c" /><text x="24" y="541" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">5</text></g>
 <g data-listing-issue-number="6"><circle cx="24" cy="629" r="11" fill="#b91c1c" /><text x="24" y="629" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">6</text></g>
 <g data-listing-issue-number="7"><circle cx="24" cy="717" r="11" fill="#b91c1c" /><text x="24" y="717" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">7</text></g>
-<g data-listing-issue-number="8"><circle cx="24" cy="805" r="11" fill="#b91c1c" /><text x="24" y="805" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">8</text></g>
-<g data-listing-issue-number="9"><circle cx="24" cy="893" r="11" fill="#b91c1c" /><text x="24" y="893" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">9</text></g>
+<g data-listing-issue-number="8"><circle cx="24" cy="783" r="11" fill="#b91c1c" /><text x="24" y="783" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">8</text></g>
+<g data-listing-issue-number="9"><circle cx="24" cy="849" r="11" fill="#b91c1c" /><text x="24" y="849" dy="0.35em" text-anchor="middle" font-family="sans-serif" font-size="11" fill="white">9</text></g>
   </g>
 </svg>
