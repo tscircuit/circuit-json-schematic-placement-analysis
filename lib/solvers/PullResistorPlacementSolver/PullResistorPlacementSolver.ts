@@ -24,6 +24,16 @@ export class PullResistorPlacementSolver extends BaseSolver {
     super()
     this.issues = issues
     this.index = new PlacementNetworkIndex(ctx)
+    for (const element of ctx.circuitJson) {
+      if (element.type !== "source_port" || element.do_not_connect) continue
+      const net = this.index.connected(element.source_port_id)
+      if (element.provides_power || element.requires_power) {
+        this.index.powerNets.add(net)
+      }
+      if (element.provides_ground || element.requires_ground) {
+        this.index.groundNets.add(net)
+      }
+    }
     this.horizontalPushbuttonComponentIds = getHorizontalPushbuttonComponentIds(
       this.index,
     )
