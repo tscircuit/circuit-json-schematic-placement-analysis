@@ -1,13 +1,10 @@
 import { Circuit } from "@tscircuit/core"
 
-// Two upright pull-up resistors with their top pins on the same supply net.
-// R2 sits at the origin and R1 is placed by the caller. schMaxTraceDistance
-// keeps the two supply pins apart, so each one gets its own supply symbol: a
-// short bar with the net name written flat above it.
-export async function createSupplySymbolPullUps(r1Position: {
-  schX: number
-  schY: number
-}) {
+// Two upright pull-up resistors, R1 1.1 above R2, with their top pins on the
+// same supply net. schMaxTraceDistance keeps the two supply pins apart, so
+// each one gets its own supply symbol: a short bar with the net name written
+// flat above it.
+export async function createStackedSupplySymbolPullUps() {
   const circuit = new Circuit()
   circuit.pcbDisabled = true
   circuit.add(
@@ -15,8 +12,8 @@ export async function createSupplySymbolPullUps(r1Position: {
       <resistor
         name="R1"
         resistance="10k"
-        schX={r1Position.schX}
-        schY={r1Position.schY}
+        schX={0}
+        schY={1.7}
         schRotation={90}
       />
       <resistor name="R2" resistance="10k" schX={0} schY={0} schRotation={90} />

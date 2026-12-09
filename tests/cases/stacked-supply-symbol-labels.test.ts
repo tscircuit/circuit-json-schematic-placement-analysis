@@ -1,10 +1,10 @@
 import { expect, test } from "bun:test"
 import { analyzeSchematicPlacement } from "lib/index"
-import { createSupplySymbolPullUps } from "../assets/supply-symbol-pull-ups"
+import { createStackedSupplySymbolPullUps } from "../assets/stacked-supply-symbol-pull-ups"
 import { createSchematicAnalysisFixtureSvg } from "../fixtures/create-schematic-analysis-fixture-svg"
 
 test("does not report a net label collision between stacked pull-ups whose supply symbols are clear of each other", async () => {
-  const circuitJson = await createSupplySymbolPullUps({ schX: 0, schY: 1.7 })
+  const circuitJson = await createStackedSupplySymbolPullUps()
   expect(circuitJson.filter((e) => e.type.endsWith("_error"))).toEqual([])
   expect(
     circuitJson.filter((e) => e.type === "schematic_net_label"),
