@@ -1,8 +1,20 @@
 import type { SchematicNetLabel } from "circuit-json"
 import type { RectBounds } from "./geometry"
+import { getSchematicTextWidth } from "./schematic-text-geometry"
+
+// A supply rail symbol as circuit-to-svg draws it for a net label: a stem from
+// the label anchor to a short bar, with the net name written flat beyond the
+// bar. The sizes follow the rail symbols in schematic-symbols.
+const RAIL_SYMBOL_STEM_LENGTH = 0.18
+const RAIL_SYMBOL_BAR_WIDTH = 0.24
+const RAIL_SYMBOL_TEXT_GAP = 0.05
+const RAIL_SYMBOL_TEXT_HEIGHT = 0.18
 
 /** Approximate label bounds shared by collision and movement validation. */
 export function getNetLabelBounds(label: SchematicNetLabel): RectBounds {
+  const railSymbolBounds = getRailSymbolLabelBounds(label)
+  if (railSymbolBounds) return railSymbolBounds
+
   const anchorSide = label.anchor_side
   const isVertical = anchorSide === "top" || anchorSide === "bottom"
 
@@ -36,4 +48,30 @@ export function getNetLabelBounds(label: SchematicNetLabel): RectBounds {
     }
   }
   return { left: label.center.x - farHalfWidth, right: anchorX, top, bottom }
+}
+
+/**
+ * Bounds of a label that is drawn as a supply rail symbol instead of a flag.
+ * The symbol is never rotated, so `anchor_side` does not change what is
+ * drawn. Returns null for every other label.
+ */
+function getRailSymbolLabelBounds(label: SchematicNetLabel): RectBounds | null {
+  const pointsUp = label.symbol_name === "rail_up"
+  const pointsDown = label.symbol_name === "rail_down"
+  if (!pointsUp && !pointsDown) return null
+
+  const anchor = label.anchor_position ?? label.center
+  const textWidth = getSchematicTextWidth(
+    label.text ?? "",
+    RAIL_SYMBOL_TEXT_HEIGHT,
+  )
+  const width = Math.max(RAIL_SYMBOL_BAR_WIDTH, textWidth)
+  const height =
+    RAIL_SYMBOL_STEM_LENGTH + RAIL_SYMBOL_TEXT_GAP + RAIL_SYMBOL_TEXT_HEIGHT
+  const left = anchor.x - width / 2
+  const right = anchor.x + width / 2
+  if (pointsUp) {
+    return { left, right, top: anchor.y + height, bottom: anchor.y }
+  }
+  return { left, right, top: anchor.y, bottom: anchor.y - height }
 }
