@@ -42,6 +42,12 @@ test("reports the motor-driver sheet's inner pin-label collision", async () => {
       minimumLabelGap: 0.1,
       suggestedSchHeight: 4.195,
     },
+    // The DRV_VREF supply symbol on R_DRV_REF_BOTTOM is written flat, and its
+    // text reaches 0.27 into R_FAULT_PU's box.
+    {
+      lineItemType: "NetLabelCollision",
+      pairs: [{ comp1Name: "R_FAULT_PU", comp2Name: "R_DRV_REF_BOTTOM" }],
+    },
   ])
   await expect(
     createIssueReproSnapshot({

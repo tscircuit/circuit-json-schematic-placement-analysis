@@ -274,7 +274,7 @@
 <g data-issue-number="3" data-issue-type="TwoPinComponentShouldBeVertical" transform="translate(574.2944059492866 608.7537603512209) scale(1)"><title>#3 TwoPinComponentShouldBeVertical
 &lt;TwoPinComponentShouldBeVertical componentName=&quot;D_TVS&quot; railPin=&quot;pin1&quot; railType=&quot;power&quot; deltaSchRotation=&quot;-90&quot; suggestedRailFacingDirection=&quot;up&quot; message=&quot;rotate D_TVS by -90° so its power-connected pin faces up and the component is vertical&quot; /&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">3</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(891.1779618049115 435.017069460777) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -283,8 +283,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -294,7 +292,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(865.1779618049115 394.651681595322) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -303,8 +301,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -314,7 +310,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(749.2509481157135 445.15734324815696) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -323,8 +319,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -334,7 +328,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(820.8720635457436 637.822545208377) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -343,8 +337,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -354,7 +346,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(697.8367415921995 811.559236098821) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -363,28 +355,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
-    &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
-    &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
-    &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
-    &lt;Move componentName=&quot;J_M4&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;5.9&quot; /&gt;
-    &lt;Move componentName=&quot;RS_M4&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;4.35&quot; /&gt;
-    &lt;Move componentName=&quot;U_DRV34&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;4.85&quot; /&gt;
-  &lt;/SuggestedFix&gt;
-&lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
-<g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(660.9937468313856 694.608078417705) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
-  &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
-    &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
-    &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
-    &lt;Move componentName=&quot;R_USB_DM&quot; newSchX=&quot;3.66&quot; newSchY=&quot;-1.39&quot; /&gt;
-    &lt;Move componentName=&quot;J_POWER&quot; newSchX=&quot;-2.25&quot; newSchY=&quot;-8.09&quot; /&gt;
-    &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
-    &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
-    &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -394,7 +364,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(556.3799222582486 456.98766266676705) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -403,8 +373,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -414,7 +382,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(543.0552644924736 489.747845191687) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -423,8 +391,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -434,7 +400,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(534.9430454625696 424.227480141847) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -443,8 +409,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -454,7 +418,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(614.3484874094376 406.286293729867) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -463,8 +427,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -474,7 +436,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(514.6624978878095 383.66638499232704) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -483,8 +445,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -494,7 +454,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(556.3799222582485 237.28173060686706) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -503,8 +463,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -514,7 +472,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(534.9430454625694 204.52154808194706) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -523,8 +481,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -534,7 +490,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(614.3484874094374 186.58036166996703) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -543,8 +499,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;
@@ -554,7 +508,7 @@
   &lt;/SuggestedFix&gt;
 &lt;/ComponentNetLabelCollision&gt;</title><circle r="11" fill="#b91c1c" /><text y="4" text-anchor="middle" fill="white" font-family="sans-serif" font-size="11">4</text></g>
 <g data-issue-number="4" data-issue-type="NetLabelCollision" transform="translate(514.6624978878094 163.96045293242705) scale(1)"><title>#4 NetLabelCollision
-&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;F1/D_REVERSE&quot; pair6=&quot;RS_M2/U_DRV12&quot; pair7=&quot;U_DRV12/J_M2&quot; pair8=&quot;J_M2/U_DRV12&quot; pair9=&quot;RS_M4/U_DRV34&quot; pair10=&quot;U_DRV34/J_M4&quot; pair11=&quot;J_M4/U_DRV34&quot;&gt;
+&lt;ComponentNetLabelCollision pair1=&quot;R_USB_DM/U_MCU&quot; pair2=&quot;SW_BOOT/U_MCU&quot; pair3=&quot;U_PD/J_POWER&quot; pair4=&quot;C_PD_VDD/R_PD_VDD&quot; pair5=&quot;RS_M2/U_DRV12&quot; pair6=&quot;U_DRV12/J_M2&quot; pair7=&quot;J_M2/U_DRV12&quot; pair8=&quot;RS_M4/U_DRV34&quot; pair9=&quot;U_DRV34/J_M4&quot; pair10=&quot;J_M4/U_DRV34&quot;&gt;
   &lt;SuggestedFix note=&quot;Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.&quot;&gt;
     &lt;Move componentName=&quot;SW_BOOT&quot; newSchX=&quot;-2.76&quot; newSchY=&quot;-1.96&quot; /&gt;
     &lt;Move componentName=&quot;U_MCU&quot; newSchX=&quot;0.48&quot; newSchY=&quot;-0.99&quot; /&gt;
@@ -563,8 +517,6 @@
     &lt;Move componentName=&quot;U_PD&quot; newSchX=&quot;1.09&quot; newSchY=&quot;-7.29&quot; /&gt;
     &lt;Move componentName=&quot;C_PD_VDD&quot; newSchX=&quot;-3.81&quot; newSchY=&quot;-12.87&quot; /&gt;
     &lt;Move componentName=&quot;R_PD_VDD&quot; newSchX=&quot;-1.55&quot; newSchY=&quot;-12.73&quot; /&gt;
-    &lt;Move componentName=&quot;F1&quot; newSchX=&quot;-4.69&quot; newSchY=&quot;-8.92&quot; /&gt;
-    &lt;Move componentName=&quot;D_REVERSE&quot; newSchX=&quot;-4.26&quot; newSchY=&quot;-10.67&quot; /&gt;
     &lt;Move componentName=&quot;J_M2&quot; newSchX=&quot;-8.44&quot; newSchY=&quot;-0.6&quot; /&gt;
     &lt;Move componentName=&quot;RS_M2&quot; newSchX=&quot;-7.73&quot; newSchY=&quot;-2.15&quot; /&gt;
     &lt;Move componentName=&quot;U_DRV12&quot; newSchX=&quot;-4.48&quot; newSchY=&quot;-1.65&quot; /&gt;

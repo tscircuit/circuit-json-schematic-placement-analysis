@@ -75,8 +75,10 @@ export async function createSwitchMatrixDiodes({
         />
       )}
       {obstacle === "label" && (
+        // The name must not read as a supply net, or the label is drawn as a
+        // flat supply symbol instead of an upright flag that fills the gap.
         <netlabel
-          net="LONG_ANNOTATION_THAT_RESERVES_VERTICAL_SPACE_123456"
+          net="LONG_ANNOTATION_THAT_RESERVES_UPRIGHT_SPACE_1234567"
           schX={1}
           schY={-10}
           anchorSide="bottom"
