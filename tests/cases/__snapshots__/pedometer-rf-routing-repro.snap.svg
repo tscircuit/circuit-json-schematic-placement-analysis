@@ -287,7 +287,7 @@
     <tspan x="18" dy="22">&lt;ComponentOverlap component1Name=&quot;J4_SWD&quot; component2Name=&quot;C20_DISPLAY_BULK&quot;</tspan>
     <tspan x="18" dy="22">  component1SchX=&quot;5.85&quot; component1SchY=&quot;-3.12&quot; component2SchX=&quot;6.4&quot; component2SchY=&quot;-3.41&quot;</tspan>
     <tspan x="18" dy="22">  overlapWidth=&quot;0.9&quot; overlapHeight=&quot;0.51&quot;&gt;</tspan>
-    <tspan x="18" dy="22">&lt;OverlapCorrectionSuggestion target=&quot;C20_DISPLAY_BULK&quot; newSchX=&quot;7.3&quot; deltaSchX=&quot;+0.9&quot; /&gt;</tspan>
+    <tspan x="18" dy="22">&lt;OverlapCorrectionSuggestion target=&quot;C20_DISPLAY_BULK&quot; newSchX=&quot;7.4&quot; deltaSchX=&quot;+1&quot; /&gt;</tspan>
     <tspan x="18" dy="22">&lt;OverlapCorrectionSuggestion target=&quot;C20_DISPLAY_BULK&quot; newSchY=&quot;-3.92&quot; deltaSchY=&quot;-0.51&quot; /&gt;</tspan>
     <tspan x="18" dy="22">&lt;/ComponentOverlap&gt;</tspan>
     <tspan x="18" dy="22">&lt;TwoPinComponentShouldBeVertical componentName=&quot;R12_I2C_SCL&quot; railPin=&quot;pin2&quot; railType=&quot;power&quot;</tspan>
