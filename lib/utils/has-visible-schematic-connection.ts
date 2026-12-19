@@ -15,14 +15,41 @@ export function hasVisibleSchematicConnection(
     return false
   const net = index.connected(a.source_port_id)
   if (net !== index.connected(b.source_port_id)) return false
-  const edges = json.flatMap((e) =>
-    e.type === "schematic_trace" &&
-    e.schematic_sheet_id === start.schematic_sheet_id &&
-    e.subcircuit_connectivity_map_key &&
-    index.connected(`connectivity:${e.subcircuit_connectivity_map_key}`) === net
-      ? e.edges
-      : [],
+  const sourceTracesById = new Map(
+    json.flatMap((e) =>
+      e.type === "source_trace" ? [[e.source_trace_id, e] as const] : [],
+    ),
   )
+  const edges = json.flatMap((e) => {
+    if (
+      e.type !== "schematic_trace" ||
+      e.schematic_sheet_id !== start.schematic_sheet_id
+    )
+      return []
+    if (e.subcircuit_connectivity_map_key) {
+      return index.connected(
+        `connectivity:${e.subcircuit_connectivity_map_key}`,
+      ) === net
+        ? e.edges
+        : []
+    }
+    const sourceTrace = e.source_trace_id
+      ? sourceTracesById.get(e.source_trace_id)
+      : undefined
+    if (!sourceTrace) return []
+    const matchesSourceTrace =
+      (sourceTrace.subcircuit_connectivity_map_key !== undefined &&
+        index.connected(
+          `connectivity:${sourceTrace.subcircuit_connectivity_map_key}`,
+        ) === net) ||
+      sourceTrace.connected_source_port_ids.some(
+        (id) => index.connected(id) === net,
+      ) ||
+      sourceTrace.connected_source_net_ids.some(
+        (id) => index.connected(id) === net,
+      )
+    return matchesSourceTrace ? e.edges : []
+  })
   const points = [
     start.center,
     end.center,

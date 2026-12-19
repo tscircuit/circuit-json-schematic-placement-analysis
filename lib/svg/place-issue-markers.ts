@@ -10,6 +10,9 @@ export const ISSUE_MARKER_RADIUS = 11
 
 /** Reserve marker centers inside the visible SVG coordinates, including a cropped viewBox. */
 export function createIssueMarkerPlacer(viewport: SvgViewport, scale = 1) {
+  if (!Number.isFinite(scale) || scale <= 0) {
+    throw new RangeError("scale must be a positive finite number")
+  }
   const inset = (ISSUE_MARKER_RADIUS + 1) * scale
   const spacing = (2 * ISSUE_MARKER_RADIUS + 4) * scale
   const left = viewport.left + inset

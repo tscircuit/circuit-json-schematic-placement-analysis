@@ -73,8 +73,9 @@ function wrapLine(line: string, maxLineLength: number): string[] {
   let remainingLine = line
 
   while (remainingLine.length > maxLineLength) {
+    const indentLength = remainingLine.length - remainingLine.trimStart().length
     const breakIndex = remainingLine.lastIndexOf(" ", maxLineLength)
-    const splitIndex = breakIndex > 0 ? breakIndex : maxLineLength
+    const splitIndex = breakIndex > indentLength ? breakIndex : maxLineLength
 
     wrappedLines.push(remainingLine.slice(0, splitIndex))
     remainingLine = `  ${remainingLine.slice(splitIndex).trimStart()}`
